@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "source": "DJS NSS internal dataset",
+  "tenure_default": "2025-26",
+  "about": {
+    "org_name": "DJS NSS",
+    "college": "Dwarkadas J. Sanghvi College of Engineering (DJSCE)",
+    "established_year": 2005,
+    "nss_full_form": "National Service Scheme",
+    "motto": "Not Me, But You",
+    "mission": "To foster the all-round development of society by addressing socio-economic issues and sustainability challenges through volunteering and service.",
+    "about": "DJS NSS is the social service committee of Dwarkadas J. Sanghvi College of Engineering (DJSCE). It conducts volunteering and community welfare activities such as awareness campaigns, rallies, donation drives, camps, cleanliness drives, and community service initiatives."
+  },
+  "abbreviations": {
+    "CP": "Chairperson",
+    "VCP": "Vice Chairperson",
+    "PO": "Program Officer",
+    "EDI": "Editorial",
+    "PUBS": "Publicity",
+    "TECH": "Technical",
+    "BDD": "Blood Donation Drive"
+  },
+  "team": {
+    "tenure": "2025-26",
+    "upper_core_roles": {
+      "Chairperson": [
+        "Dhvanil Shah"
+      ],
+      "Vice Chairperson": [
+        "Zeel Bhadra"
+      ],
+      "Secretary": [
+        "Manav Bhansali"
+      ],
+      "Joint Secretary": [
+        "Jaineel Pandya"
+      ],
+      "Treasurer": [
+        "Krish Khambhadiya"
+      ],
+      "Joint Treasurer": [
+        "Avumm Dedhiaa"
+      ]
+    },
+    "core_department_heads": {
+      "Student Leader": [
+        "Swayam Shah",
+        "Disha Gaglani"
+      ],
+      "Head of Publicity": [
+        "Dhvani Shah",
+        "Pratyaksha Khamkar",
+        "Arya Shah"
+      ],
+      "Head of Technical": [
+        "Tanish Shah",
+        "Yash Manek"
+      ],
+      "Head of Events": [
+        "Shrawani Jagtap",
+        "Mihir Sanghvi",
+        "Harsh Shah"
+      ],
+      "Head of Creatives": [
+        "Diya Mehtalia",
+        "Dhairvi Sangani"
+      ],
+      "Head of Social Media": [
+        "Aaryan Khanna",
+        "Aayush Trada"
+      ],
+      "Head of Editorial": [
+        "Soumya Gala",
+        "Mukti Bhavsar",
+        "Kaustubh Pansania"
+      ]
+    },
+    "principal_and_program_officers": [
+      {
+        "name": "Dr. Hari Vasudevan",
+        "role": "Principal"
+      },
+      {
+        "name": "Prof. Alisha Banz",
+        "role": "Program Officer"
+      },
+      {
+        "name": "Prof. Rahul Taware",
+        "role": "Program Officer"
+      },
+      {
+        "name": "Prof. Vyankatesh Bagal",
+        "role": "Program Officer"
+      }
+    ]
+  },
+  "events": {
+    "note": "All event dates are in YYYY-MM-DD format.",
+    "events": [
+      {
+        "name": "Aabhar 2022",
+        "date": "2022-12-20",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "An event organized to express gratitude and appreciation towards sanitation workers, security personnel, and support staff."
+      },
+      {
+        "name": "Orphanage Visit",
+        "date": "2024-01-14",
+        "location": "Andheri",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A visit organized to spread joy among children by conducting games, activities, and meaningful interactions."
+      },
+      {
+        "name": "NSS Camp",
+        "date": "2024-01-26",
+        "location": "Dahanu",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A week-long camp focused on community service, teamwork, and rural development initiatives."
+      },
+      {
+        "name": "BLOOD DONATION DRIVE",
+        "date": "2026-02-26",
+        "location": "DJ Sanghvi College of Engineering, 4th Floor, AIML Department",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A blood donation drive organized in collaboration with the Red Cross Society to encourage life-saving donations and spread awareness.",
+        "timing": "8:00 AM to 6:00 PM",
+        "collaboration": "MGM Hospital",
+        "eligibility": {
+          "min_age": 18,
+          "min_weight_kg": 45,
+          "tattoo_rule": "Allowed only if tattoo is at least 3 months old."
+        },
+        "certificate": "Yes. Every blood donor gets an offline donation certificate on the spot.",
+        "duration": "10 to 15 minutes",
+        "purpose": "To collect blood for blood banks and help patients such as thalassemia patients.",
+        "who_can_attend": "students, staff, and outsiders (everyone)",
+        "notes": "Donors should eat food before donating.",
+        "last_bdd_date": "2025-09-26"
+      },
+      {
+        "name": "ANNUAL CHARITY DRIVE",
+        "date": "2024-02-20",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A fundraising drive organized to support specially-abled children through community participation and charitable contributions."
+      },
+      {
+        "name": "Juhu Beach Cleanup",
+        "date": "2024-02-25",
+        "location": "Juhu Beach",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A cleanup drive organized at Juhu Beach to remove litter and promote awareness about marine pollution."
+      },
+      {
+        "name": "Cybersavvy",
+        "date": "2024-02-28",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A workshop organized to educate students about cybersecurity, online privacy, and safe internet practices."
+      },
+      {
+        "name": "Anti Dowry Rally",
+        "date": "2024-03-08",
+        "location": "University Campus",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A rally organized to raise awareness and advocate against the dowry system, promoting gender equality and social justice."
+      },
+      {
+        "name": "Bandra Beach Cleanup",
+        "date": "2024-03-12",
+        "location": "Bandra Beach",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A beach cleanup drive organized to restore Bandra Beach and spread awareness about environmental conservation."
+      },
+      {
+        "name": "Versova Beach Cleanup",
+        "date": "2024-03-18",
+        "location": "Versova Beach",
+        "max_volunteers": 60,
+        "status": "Past",
+        "description": "A cleanup drive conducted at Versova Beach to reduce plastic pollution and spread awareness about marine conservation."
+      },
+      {
+        "name": "Connect for Sensory Board Event",
+        "date": "2024-04-05",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A social service initiative where volunteers created sensory boards to support differently-abled children in cognitive development."
+      },
+      {
+        "name": "NEWSPAPER COLLECTION DRIVE",
+        "date": "2024-06-05",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A recycling initiative conducted on World Environment Day to promote sustainability and responsible waste management."
+      },
+      {
+        "name": "TREE PLANTATION",
+        "date": "2024-08-09",
+        "location": "Veer Savarkar Udhyan, Borivali West",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A tree plantation drive conducted to promote environmental responsibility and contribute towards a greener and healthier future."
+      },
+      {
+        "name": "GRAIN-A-THON",
+        "date": "2024-08-15",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A food donation drive conducted to support underprivileged communities through collective contributions of grains and essential supplies."
+      },
+      {
+        "name": "INDEPENDENCE DAY RALLY",
+        "date": "2024-08-15",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A rally organized to celebrate Independence Day and promote patriotism, unity, and civic responsibility among students."
+      },
+      {
+        "name": "Meri Mitti Mera Desh",
+        "date": "2024-08-15",
+        "location": "Nationwide",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A nationwide campaign promoting pride in India’s heritage and encouraging citizens to reconnect with the soil and history of the nation."
+      },
+      {
+        "name": "Stem Cell Donation Drive 2024",
+        "date": "2024-08-16",
+        "location": "Dwarkadas J. Sanghvi College of Engineering",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A stem cell donation drive encouraging students to register as potential donors and support patients battling blood cancers."
+      },
+      {
+        "name": "Budget Buzz",
+        "date": "2024-08-29",
+        "location": "University Auditorium",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "An informative event designed to help students understand the Union Budget and its impact on the country’s economy."
+      },
+      {
+        "name": "VOTER REGISTRATION",
+        "date": "2024-09-15",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A voter registration drive conducted to encourage students to participate in democracy and exercise their right to vote."
+      },
+      {
+        "name": "Mann Ki Baat",
+        "date": "2024-09-25",
+        "location": "Nationwide",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A nationwide radio program session conducted to encourage civic awareness and collective participation in national initiatives."
+      },
+      {
+        "name": "Swachhata hi Seva",
+        "date": "2024-10-02",
+        "location": "Nationwide",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "A nationwide cleanliness campaign encouraging citizens to actively participate in keeping their surroundings clean."
+      },
+      {
+        "name": "Gandhi Jayanti Bhajan Sandhya",
+        "date": "2024-10-02",
+        "location": "University Campus",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "An annual event held to commemorate Gandhi Jayanti through devotional singing and reflection on Gandhian values."
+      },
+      {
+        "name": "Laxmarao Inaamdaar Memorial Lecture",
+        "date": "2024-10-10",
+        "location": "University Auditorium",
+        "max_volunteers": 50,
+        "status": "Past",
+        "description": "An annual memorial lecture organized to honor the legacy of Laxmarao Inamdaar and inspire social responsibility through thought-provoking discussions."
+      },
+      {
+        "name": "Blood Donation Drive",
+        "date": "2026-02-26",
+        "location": "DJ Sanghvi College of Engineering, 4th Floor, AIML Department",
+        "max_volunteers": 70,
+        "status": "Past",
+        "description": "The 19th Annual NSS Blood Donation Drive was organized at Dwarkadas J. Sanghvi College of Engineering, supporting children suffering from thalassemia through life-saving blood donations.",
+        "timing": "8:00 AM to 6:00 PM",
+        "collaboration": "MGM Hospital",
+        "eligibility": {
+          "min_age": 18,
+          "min_weight_kg": 45,
+          "tattoo_rule": "Allowed only if tattoo is at least 3 months old."
+        },
+        "certificate": "Yes. Every blood donor gets an offline donation certificate on the spot.",
+        "duration": "10 to 15 minutes",
+        "purpose": "To collect blood for blood banks and help patients such as thalassemia patients.",
+        "who_can_attend": "students, staff, and outsiders (everyone)",
+        "notes": "Donors should eat food before donating.",
+        "last_bdd_date": "2025-09-26"
+      },
+      {
+        "name": "Blood Donation Drive at Andheri Railway Station",
+        "date": "2025-04-01",
+        "location": "Andheri Railway Station, Mumbai",
+        "max_volunteers": 20,
+        "status": "Past",
+        "description": "A blood donation drive held at Andheri Railway Station in collaboration with Jagjivan Ram Hospital and Indian Railways, where 50 individuals donated blood."
+      },
+      {
+        "name": "Education Drive Mahalaxmi",
+        "date": "2025-04-18",
+        "location": "Mahalaxmi, Mumbai",
+        "max_volunteers": 6,
+        "status": "Past",
+        "description": "A creative and interactive educational session for children including crafts, film screening, games, and performances."
+      },
+      {
+        "name": "Mahim Beach Clean Up",
+        "date": "2025-06-05",
+        "location": "Mahim Causeway Slope, Mumbai (Mithi River Bank)",
+        "max_volunteers": 4,
+        "status": "Past",
+        "description": "A beach clean-up drive organized on World Environment Day 2025 at Mahim Causeway to combat plastic pollution and promote environmental responsibility."
+      },
+      {
+        "name": "Paper Bag Distribution Drive",
+        "date": "2025-06-22",
+        "location": "Grant Road (Start Point) + Andheri, Vile Parle, Borivali (Mumbai)",
+        "max_volunteers": 14,
+        "status": "Past",
+        "description": "A sustainability-focused drive to distribute paper bags and combat plastic pollution across Mumbai."
+      },
+      {
+        "name": "Tree Plantation Drive",
+        "date": "2025-06-28",
+        "location": "Aarey Colony, Mumbai",
+        "max_volunteers": 22,
+        "status": "Past",
+        "description": "A tree plantation event organized by DJS NSS in collaboration with ConnectFor to promote environmental responsibility and restore urban greenery in Aarey Colony, Mumbai."
+      },
+      {
+        "name": "Education Drive 2025",
+        "date": "2025-07-13",
+        "location": "Loknete Gopinath Munde Shakti Ground, Dahisar West",
+        "max_volunteers": 40,
+        "status": "Past",
+        "description": "An engaging education drive in collaboration with the Robin Hood Army, fostering learning through creativity and science for underprivileged children."
+      },
+      {
+        "name": "Bamboo Products Stall",
+        "date": "2025-08-04",
+        "location": "DJ Sanghvi College",
+        "max_volunteers": 24,
+        "status": "Past",
+        "description": "A bamboo products stall organized by DJS NSS to support and promote the work of tribal women artisans."
+      },
+      {
+        "name": "Independence Day Rally 2025",
+        "date": "2025-08-15",
+        "location": "DJ Sanghvi College Campus",
+        "max_volunteers": 40,
+        "status": "Past",
+        "description": "The NSS unit of DJ Sanghvi College celebrated Independence Day with a flag hoisting ceremony, inspiring address, and a rally promoting unity and patriotism."
+      },
+      {
+        "name": "Orphanage Visit – A Journey to the Heart of Hope",
+        "date": "2025-08-23",
+        "location": "Catherine Orphan Home, Andheri West, Mumbai",
+        "max_volunteers": 74,
+        "status": "Past",
+        "description": "A heartfelt visit to Catherine Orphan Home, Andheri West, where NSS volunteers spent quality time with children through games, music, and conversations."
+      },
+      {
+        "name": "Juhu Beach Cleaning Drive",
+        "date": "2025-09-07",
+        "location": "Juhu Beach, Mumbai",
+        "max_volunteers": 84,
+        "status": "Past",
+        "description": "84 volunteers from Dwarkadas J. Sanghvi College of Engineering came together to clean up Juhu Beach after Ganesh Visarjan, promoting environmental responsibility."
+      },
+      {
+        "name": "Mangrove Cleaning",
+        "date": "2025-09-19",
+        "location": "Bandra Mangroves, Mumbai",
+        "max_volunteers": 20,
+        "status": "Past",
+        "description": "DJSNSS volunteers came together at Bandra to clean mangroves, restoring Mumbai’s natural shield against floods and climate change."
+      },
+      {
+        "name": "Old Age Home Visit",
+        "date": "2025-09-20",
+        "location": "Mahakali Jan Seva Foundation & Vimalta Devi Foundation, Borivali, Mumbai",
+        "max_volunteers": 60,
+        "status": "Past",
+        "description": "DJSNSS volunteers visited old age homes in Borivali, sharing joy, conversations, and companionship with the residents."
+      },
+      {
+        "name": "Blood Donation Drive 2025",
+        "date": "2025-09-26",
+        "location": "Dwarkadas J. Sanghvi College of Engineering, Mumbai",
+        "max_volunteers": 84,
+        "status": "Past",
+        "description": "DJSNSS organized a Blood Donation Drive, encouraging students and staff to contribute towards saving lives through the simple yet powerful act of donating blood."
+      },
+      {
+        "name": "Bhajan Sandhya – A Confluence of Non-Violence and Service",
+        "date": "2025-10-01",
+        "location": "Gateway of India, Mumbai",
+        "max_volunteers": 10,
+        "status": "Past",
+        "description": "A university-level event organized by NSS to promote the ideals of non-violence, peace, and social awareness through bhajans, prayers, and a rally commemorating Gandhi Jayanti."
+      },
+      {
+        "name": "Grain-a-thon 3.0",
+        "date": "2025-10-08",
+        "location": "Dwarkadas J. Sanghvi College of Engineering, Vile Parle (W)",
+        "max_volunteers": 100,
+        "status": "Past",
+        "description": "Spanning five impactful days, Grain-a-thon 3.0 brought together students of Dwarkadas J. Sanghvi College of Engineering in a heartfelt effort to combat hunger and promote sustainability. Through an interdepartmental grain donation drive, over 11,672 kg of grains were collected, packed, and distributed to NGOs across Mumbai, reflecting the power of unity and compassion in action."
+      },
+      {
+        "name": "Run for Unity",
+        "date": "2025-10-31",
+        "location": "From Mithibai College Junction to Birla Lane Junction and return",
+        "max_volunteers": 68,
+        "status": "Past",
+        "description": "Run for Unity was organized to honour the birth anniversary of Sardar Vallabhbhai Patel, celebrating his role in uniting India. Led by Juhu Police Station under the guidance of Sr. Police Inspector Shri Sunil Jadhav, the event brought together enthusiastic participants from the Juhu–Vile Parle area for a unity walk symbolizing national integrity and community spirit."
+      },
+      {
+        "name": "Blood Donation Drive",
+        "date": "2026-02-26",
+        "location": "DJ Sanghvi College of Engineering, 4th Floor, AIML Department",
+        "max_volunteers": 75,
+        "status": "Upcoming",
+        "description": "DJSNSS is organizing a Blood Donation Drive to encourage students and staff to donate blood and contribute towards saving lives through this simple yet powerful act of service.",
+        "timing": "8:00 AM to 6:00 PM",
+        "collaboration": "MGM Hospital",
+        "eligibility": {
+          "min_age": 18,
+          "min_weight_kg": 45,
+          "tattoo_rule": "Allowed only if tattoo is at least 3 months old."
+        },
+        "certificate": "Yes. Every blood donor gets an offline donation certificate on the spot.",
+        "duration": "10 to 15 minutes",
+        "purpose": "To collect blood for blood banks and help patients such as thalassemia patients.",
+        "who_can_attend": "students, staff, and outsiders (everyone)",
+        "notes": "Donors should eat food before donating.",
+        "last_bdd_date": "2025-09-26"
+      }
+    ],
+    "last_event_override": {
+      "name": "Republic Day Rally",
+      "date": "2026-01-26"
+    },
+    "last_bdd_override": "2025-09-26"
+  }
+}

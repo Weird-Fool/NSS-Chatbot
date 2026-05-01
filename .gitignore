@@ -1,0 +1,72 @@
+# ========================
+# Secrets & Environment
+# ========================
+.env
+.env.*
+*.env
+secrets.py
+config_local.py
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Unit test / coverage
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+*.cover
+
+# ========================
+# Chat / Runtime State
+# ========================
+chat_history.json
+
+# ========================
+# Vector DB / Model Cache
+# ========================
+chroma_db/
+*.chroma
+*.index
+*.faiss
+
+# ========================
+# Jupyter / IPython
+# ========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
